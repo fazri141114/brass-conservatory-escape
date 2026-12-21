@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brass Conservatory — One Room, Three Locks</title>
+<style>
+  html,body{margin:0;padding:0;background:#07131a;color:#e8f0e9;font-family:Georgia,'Times New Roman',serif}
+  body{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:14px;box-sizing:border-box;
+       background:radial-gradient(1100px 620px at 50% 18%,#173845 0%,#0a1f2a 52%,#050e14 100%)}
+  h1{font-size:21px;letter-spacing:.14em;margin:0;font-weight:normal;text-transform:uppercase;color:#f2d492}
+  h1 small{display:block;text-align:center;font-size:12px;letter-spacing:.28em;color:#9fc6bd;margin-top:4px}
+  canvas{width:min(1280px,98vw);height:auto;border:2px solid #b08a3e;border-radius:10px;box-shadow:0 24px 70px rgba(0,0,0,.65),0 0 0 6px rgba(176,138,62,.12);background:#0d2733;cursor:pointer}
+  canvas:focus{outline:3px solid #f2d492;outline-offset:3px}
+  .help{max-width:1280px;width:98vw;display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:center;font-size:14px;color:#c9ddd2}
+  .help b{color:#f2d492;font-weight:normal}
+  kbd{background:#122e3b;border:1px solid #3d6a72;border-bottom-width:3px;border-radius:5px;padding:1px 7px;font-family:inherit;color:#fff}
+</style>
+</head>
+<body>
+<h1>The Brass Conservatory<small>One room &middot; Three locks &middot; No way back</small></h1>
+<canvas id="room" width="1280" height="720" tabindex="0" aria-label="Escape room game canvas. Click objects in the room, or use arrow keys and Enter."></canvas>
+<div class="help">
+  <span><b>Mouse</b> click what glows</span>
+  <span><kbd>&larr;</kbd><kbd>&rarr;</kbd> choose &nbsp;<kbd>Enter</kbd> use</span>
+  <span><kbd>0</kbd>&ndash;<kbd>9</kbd> keypad</span>
+  <span><kbd>H</kbd> hint</span>
+  <span><kbd>R</kbd> restart</span>
+  <span><kbd>Esc</kbd> close panel</span>
+</div>
+<noscript><p>This room needs JavaScript: its locks are drawn and turned by the game's own code.</p></noscript>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
